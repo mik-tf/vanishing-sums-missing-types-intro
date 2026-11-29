@@ -1,7 +1,7 @@
 ---
 title: 'Which ways of adding up to zero did a list miss? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21'
 author: "Michaël Perreault"
-date: "2026-11-26"
+date: "2026-11-29"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -12,6 +12,8 @@ header_title: "Which ways of adding up to zero did a list miss?"
 ---
 
 DOI of this text: [doi:10.5281/zenodo.24576582](https://doi.org/10.5281/zenodo.24576582)
+
+**Correction (v1.0.3).** Two wording fixes: the authors' program tests with floating point arithmetic, not decimal arithmetic, and the symmetry check proves that the weight 17 list is incomplete but does not settle the weight 17 count. No result changes.
 
 This is an introductory text to the research paper *Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21* [Per26], by the same author. The paper has the proofs and the full computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
 
@@ -31,7 +33,7 @@ The question is simple to ask. **What are all the minimal ways to cancel, for ea
 
 Mathematicians have worked on this list for sixty years, weight after weight. Christie, Dykema and Klep [CDK] classified every minimal vanishing sum up to weight 16, by hand. Their proof does not use a computer. To keep the list short they describe a sum by its **type**, a recipe for building it. A recipe says, for example: take seven small groups of arrows, turn them by seven evenly spaced turns, and choose the groups so that all seven have the same total. Then the seven turned totals cancel, because seven evenly spaced arrows cancel. In the example of this note, six of the seven groups are pairs of arrows and the seventh group has five arrows, chosen to have the same total as a pair. That makes 17 arrows in all, six pairs and five more.
 
-Beyond weight 16 the authors used a computer program to produce a table of types for weights 17 to 21. They say clearly that this table is **conjectural**. Their program was written by hand, it was not formally verified, and it tests whether a sum vanishes with ordinary decimal arithmetic, which can round. Their table has 51 types at weight 17.
+Beyond weight 16 the authors used a computer program to produce a table of types for weights 17 to 21. They say clearly that this table is **conjectural**. Their program was written by hand, it was not formally verified, and it tests whether a sum vanishes with approximate computer arithmetic (floating point), which can round. Their table has 51 types at weight 17.
 
 The table is nevertheless used. Later papers cite the classification up to weight 20 or 21. We do not claim that anything in those papers is wrong. We say only that results which rest on the table for weights 17 to 21 may need rechecking, and that is why a precise check is worth doing.
 
@@ -53,7 +55,7 @@ The table fails this test. Its types that have the shape of the sums above can b
 
 ![The types of this shape, in their four families. Each circle is one type, and the numbers are only labels. Blue: the nine types the table holds. Red rings: the two types the table lacks, which are the types of the two sums found in this paper.](figures/intro_fig3_families.png){width=70%}
 
-This is a good habit in general. If a list is claimed to be complete, check it against its own symmetries. It is cheap, and here it settles weight 17 without any search.
+This is a good habit in general. If a list is claimed to be complete, check it against its own symmetries. It is cheap, and here it proves, without any search, that the list at weight 17 is incomplete.
 
 # Where the gaps come from
 
