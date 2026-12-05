@@ -1,14 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Which ways of adding up to zero did a list miss? Introductory text to Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21"
+abstract: "An introduction, without needing equations, to arrows on a clock face that add up to zero: the reader will understand what a minimal vanishing sum is, why a published list of them for weights 17 to 21 was missing some, and what an exact search found. Version 1.0.4 corrects two statements of version 1.0.3 and adds a credit."
 type: generic
 authors:
   - family-names: Perreault
     given-names: Michaël
     orcid: "https://orcid.org/0009-0003-0017-7658"
     affiliation: "Independent researcher"
-version: "1.0.3"
-date-released: "2026-11-29"
+version: "1.0.4"
+date-released: "2026-12-05"
 doi: "10.5281/zenodo.24576582"
 repository-code: "https://github.com/mik-tf/vanishing-sums-missing-types-intro"
 license: CC-BY-4.0

@@ -9,7 +9,7 @@
       "affiliation": "Independent researcher"
     }
   ],
-  "description": "<p>A plain-language introduction to a research paper on minimal vanishing sums of roots of unity of weights 17 to 21 that a conjectural classification missed. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim.</p>",
+  "description": "<p>A plain-language introduction to a research paper on minimal vanishing sums of roots of unity of weights 17 to 21 that a conjectural classification missed. The paper has the proofs; this note has the idea, and it says what the paper does and does not claim. Version 1.0.4 corrects two statements of version 1.0.3 and adds a credit.</p>",
   "keywords": [
     "vanishing sums",
     "roots of unity",
@@ -17,7 +17,7 @@
     "cyclotomic"
   ],
   "license": "cc-by-4.0",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.24562183",
