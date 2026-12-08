@@ -2,7 +2,7 @@
 title: 'Which ways of adding up to zero did a list miss? `\\[1.2ex]\large\itshape`{=latex} Introductory text to Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21'
 description: "An introduction, without needing equations, to arrows on a clock face that add up to zero: the reader will understand what a minimal vanishing sum is, why a published list of them for weights 17 to 21 was missing some, and what an exact search found. Version 1.0.4 corrects two statements of version 1.0.3 and adds a credit."
 author: "Michaël Perreault"
-date: "2026-12-05"
+date: "2026-12-08"
 format: "article"
 toc: false
 header_footer_policy: "all"
@@ -15,18 +15,6 @@ header_title: "Which ways of adding up to zero did a list miss?"
 DOI of this text: [doi:10.5281/zenodo.24576582](https://doi.org/10.5281/zenodo.24576582)
 
 This is an introductory text to the research paper *Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21* [Per26], by the same author. The paper has the proofs and the full computations. This note has the idea. No equations are needed to follow it. It makes no claim the paper does not make, and it says which claims are proved and which are only computed.
-
-# Correction (v1.0.4) {#correction}
-
-This version corrects two statements of version 1.0.3 and adds a credit.
-
-First, versions 1.0 to 1.0.3 of this text said "We do not claim the table is wrong outside weight 17". That was not correct: the same text reports sums at weights 18 to 21 that the table's types do not give. The paper's version 1.0.5 withdrew that sentence, and this text now says what is proved at weight 17 and what is computed, not proved, at weights 18 to 21.
-
-Second, those versions said "The table's list of sums at weight 17 has 8258 rotation classes". That was not correct: Christie, Dykema and Klep [CDK] list 51 types at weight 17 and give no count of sums. The number 8258 comes from the paper [Per26]: it is the number of rotation classes obtained by expanding those 51 types into sums. The statement was made in four places: the sentence quoted here, the caption and the axis label of the last figure, and the words "every thirty listed" in the section "Why it matters". All four now say that the count comes from the table's types.
-
-This version also adds the credit to Ward, Daugherty and Ryan [WDR] for 336 minimal sums of weight 21 in which one arrow is used twice, which they reported before us; versions 1.0.2 and 1.0.3 cited their record for the total 8260 at weight 17 only, and the paper credits them for the 336 sums from its version 1.0.5. Other changes, none of them a correction: the text now says that [WDR] also reported the four other totals up to weight 21; the sentence on earlier work names what was searched and when; the reference [WDR] gives the earlier title of the record and says that it is informal; the caption of the second figure no longer mentions a script; the Use of AI line names December; and a few phrases are made more exact or plainer. No result changes. The terms used here are explained in the sections below.
-
-Version 1.0.3 made two wording fixes: the authors' program tests with floating point arithmetic, not decimal arithmetic, and the symmetry check proves that the weight 17 list is incomplete but does not settle the weight 17 count. No result changed.
 
 # Arrows that cancel
 
@@ -126,3 +114,15 @@ DOI: [doi:10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183)
 [Per26] M. Perreault, *Missing types in the conjectural classification of minimal vanishing sums of roots of unity of weights 17 to 21*, 2026, Zenodo. [doi:10.5281/zenodo.24562183](https://doi.org/10.5281/zenodo.24562183).
 
 [WDR] G. J. Ward, B. W. Daugherty, S. M. Ryan, *Minimal vanishing sums of roots of unity: counts to weight 16, restricted conductor-210 enumerations to weight 27, rational dimension up to seventeen, and bonds of $K_{p,q}$ for the minimal sums of 2pq-th roots*, Zenodo, versions 1.0 (2026-10-19) to 1.5 (2026-10-26), [doi:10.5281/zenodo.23483793](https://doi.org/10.5281/zenodo.23483793). The title of versions 1.0 to 1.2 reads "counts to weight 16, provisional counts to weight 21, and repeated-root witnesses at conductor 210". Informal record; the totals at weights 17 to 21 are stated there to be provisional.
+
+# Correction (v1.0.4) {#correction}
+
+This version corrects two statements of version 1.0.3 and adds a credit.
+
+First, versions 1.0 to 1.0.3 of this text said "We do not claim the table is wrong outside weight 17". That was not correct: the same text reports sums at weights 18 to 21 that the table's types do not give. The paper's version 1.0.5 withdrew that sentence, and this text now says what is proved at weight 17 and what is computed, not proved, at weights 18 to 21.
+
+Second, those versions said "The table's list of sums at weight 17 has 8258 rotation classes". That was not correct: Christie, Dykema and Klep [CDK] list 51 types at weight 17 and give no count of sums. The number 8258 comes from the paper [Per26]: it is the number of rotation classes obtained by expanding those 51 types into sums. The statement was made in four places: the sentence quoted here, the caption and the axis label of the last figure, and the words "every thirty listed" in the section "Why it matters". All four now say that the count comes from the table's types.
+
+This version also adds the credit to Ward, Daugherty and Ryan [WDR] for 336 minimal sums of weight 21 in which one arrow is used twice, which they reported before us; versions 1.0.2 and 1.0.3 cited their record for the total 8260 at weight 17 only, and the paper credits them for the 336 sums from its version 1.0.5. Other changes, none of them a correction: the text now says that [WDR] also reported the four other totals up to weight 21; the sentence on earlier work names what was searched and when; the reference [WDR] gives the earlier title of the record and says that it is informal; the caption of the second figure no longer mentions a script; the Use of AI line names December; and a few phrases are made more exact or plainer. No result changes. The terms used here are explained in the sections below.
+
+Version 1.0.3 made two wording fixes: the authors' program tests with floating point arithmetic, not decimal arithmetic, and the symmetry check proves that the weight 17 list is incomplete but does not settle the weight 17 count. No result changed.
